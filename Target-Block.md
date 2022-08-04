@@ -1,4 +1,7 @@
 ## Description
+
+<img align="left" width="128px" alt="Image of Block" src="https://github.com/tweaked-programs/cccbridge/blob/1.18.2-fabric/docs/target_block.png?raw=true">
+
 The Target Block **pretends to be a display** *(aka. target)* for the Display Link. This way, the **content of Source Blocks can be collected** and then processed as desired. The principle here is the same as with the [Source Block](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#source-block): *Data is always transmitted when the lamp flashes. both that of Source Blocks and the stats of the emulated screen, the Target Block provides.*
 
 A emulated screen has **16 lines**, which could be divided into different sources. However, a source block can also use several. To define on which line a Source Block starts, this can be configured in the related display link.
