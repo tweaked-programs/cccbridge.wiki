@@ -8,14 +8,14 @@ The temporarily stored content in the block can be manipulated via the periphera
   
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
-| [setCursorPos(nX, nY)](https://github.com/tweaked-programs/cccbridge/wiki/#-setcursorposnx-ny) | Sets the position of the cursor. term.write will begin from this position. |
-| [write(sText)](https://github.com/tweaked-programs/cccbridge/wiki/#-writestext)         | Will write the given input to the linked display.                          |
-| [scroll(yDiff)](https://github.com/tweaked-programs/cccbridge/wiki/#-scrollydiff)        | Scrolls the displays content vertically for [yDiff] lines.                 |
-| [clear()]( https://github.com/tweaked-programs/cccbridge/wiki/#-clear  )              | Clears the whole screen.                                                   |
-| [clearLine()](https://github.com/tweaked-programs/cccbridge/wiki/#-clearline)          | Clears the line at the cursor position.                                    |
-| [getLine(nY)](https://github.com/tweaked-programs/cccbridge/wiki/#-getlineny)          | Returns the line at the wanted display position.                           |
-| [getCursorPos()](https://github.com/tweaked-programs/cccbridge/wiki/#-getcursorpos)       | Returns the current current cursor position.                               |
-| [getSize()](https://github.com/tweaked-programs/cccbridge/wiki/#-getsize)            | Returns the current display size.                                          |
+| [setCursorPos(nX, nY)](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-setcursorposnx-ny) | Sets the position of the cursor. term.write will begin from this position. |
+| [write(sText)](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-writestext)         | Will write the given input to the linked display.                          |
+| [scroll(yDiff)](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-scrollydiff)        | Scrolls the displays content vertically for [yDiff] lines.                 |
+| [clear()]( https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-clear  )              | Clears the whole screen.                                                   |
+| [clearLine()](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-clearline)          | Clears the line at the cursor position.                                    |
+| [getLine(nY)](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-getlineny)          | Returns the line at the wanted display position.                           |
+| [getCursorPos()](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-getcursorpos)       | Returns the current current cursor position.                               |
+| [getSize()](https://github.com/tweaked-programs/cccbridge/wiki/Source-Target-Block#-getsize)            | Returns the current display size.                                          |
 
 ***
 
