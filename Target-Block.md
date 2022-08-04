@@ -13,7 +13,7 @@ The provided commands are detailed descriped bellow.
 | [clearLine()](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-clearline)  | Clears the line at the given y position.         |
 | [getLine(nY)](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-getlineny)  | Returns the line at the wanted display position. |
 | [getSize()](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-getsize)    | Returns the current display size.                |
-| [setWidth(nW)](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-setwidthny) | Sets the new width of the display.               |
+| [setWidth(nW)](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-setwidthnw) | Sets the new width of the display.               |
 
 ***
 
