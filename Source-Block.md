@@ -5,7 +5,8 @@ The Source Block identifies itself as a source of data for the Display Link. It 
 
 **WARNING! The block stores the content only temporarily! If the chunks are no longer loaded, the content is lost without further intervention!**  
   
-## API
+## Peripheral
+The peripheral is called "create_source". It can be attatched like any other.
 The temporarily stored content in the block can be manipulated via the peripheral. The commands provided for this are listed in detail below. Basically, however, this is more or less the **[Term API](https://tweaked.cc/module/term.html)** *(but stripped down, as restrictions currently apply)*.  
   
 |                      |                                                                            |
