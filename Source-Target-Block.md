@@ -2,7 +2,8 @@
 
 The Source Block identifies itself as a source of data for the Display Link. It transfers the stats of the display *(i.e. the size)* to the source block, which in turn **transfers the cached content to the display**. *Data is only exchanged when the cyan lamp in the Display Link flashes!*  
 > Note: This can also be forced to exchange data with a Redstone signal.  
-### *The block stores the content only temporarily! If the chunks are no longer loaded, the content is lost without further intervention!*  
+
+**WARNING! The block stores the content only temporarily! If the chunks are no longer loaded, the content is lost without further intervention!**  
   
 The temporarily stored content in the block can be manipulated via the peripheral. The commands provided for this are listed in detail below. Basically, however, this is more or less the **[Term API](https://tweaked.cc/module/term.html)** *(but stripped down, as restrictions currently apply)*.  
   
