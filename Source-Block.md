@@ -1,5 +1,7 @@
 ## Description
 
+<img align="left" width="128px" alt="Image of Block" src="https://github.com/tweaked-programs/cccbridge/blob/1.18.2-fabric/docs/source_block.png?raw=true">
+
 The Source Block identifies itself as a source of data for the Display Link. It transfers the stats of the display *(i.e. the size)* to the source block, which in turn **transfers the cached content to the display**. *Data is only exchanged when the cyan lamp in the Display Link flashes!*  
 > Note: This can also be forced to exchange data with a Redstone signal.  
 
