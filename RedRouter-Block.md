@@ -11,10 +11,10 @@ Getting input is also possible. ``getAnalogInput("back")`` will return the curre
 |----------------------|----------------------------------------------------------------------------|
 | [setOutput(side, on)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setOutputside-on) | Toggles a redstone signal for a specific side.   |
 | [setAnalogOutput(side, value)]( https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setAnalogOutputside-value  )              | Set a redstone signal strength for a specific side.                                                     |
-| [getOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-clearline)          | Get the current redstone output of a specific side. *(see ``setOutput``)*                                      |
-| [getInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getlineny)          | Get the current redstone input of a specific side.                           |
-| [getAnalogOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getcursorpos)       | Get the redstone output signal strength for a specific side.  *(see ``setAnalogOutput``)*                               |
-| [getAnalogInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getsize)            | Get the redstone input signal strength for a specific side.                                          |
+| [getOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getOutputside)          | Get the current redstone output of a specific side. *(see ``setOutput``)*                                      |
+| [getInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getInputside)          | Get the current redstone input of a specific side.                           |
+| [getAnalogOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogOutputside)       | Get the redstone output signal strength for a specific side.  *(see ``setAnalogOutput``)*                               |
+| [getAnalogInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogInputside)            | Get the redstone input signal strength for a specific side.                                          |
 
 ***
 
