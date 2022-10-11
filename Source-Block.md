@@ -6,6 +6,8 @@ The Source Block acts as a source of data for the Display Link. It transfers the
 > Note: This can also be forced to exchange data with a Redstone signal.  
 Basically, this is more or less the **[Term API](https://tweaked.cc/module/term.html)** *(but stripped down, as restrictions currently apply)*.  
   
+> Note: The Source Block will also send a "monitor_resize" event, whenever the display size of the target changes.
+  
 ## Example
 ![Computer running on a Create Display](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif)  
 This is the [code](https://devbin.dev/QmqbqzuI), that the computer in the [gif](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif) uses.  
