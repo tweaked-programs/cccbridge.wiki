@@ -12,6 +12,18 @@ Basically, this is more or less the **[Term API](https://tweaked.cc/module/term.
 ![Computer running on a Create Display](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif)  
 This is the [code](https://devbin.dev/QmqbqzuI), that the computer in the [gif](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif) uses.  
   
+## Recipe  
+This is how you craft it:  
+```
+4x Gold [S]heet                   |   SFS
+2x [P]aper                        |   PBP
+1x [F]loppy Disk                  |   SGS
+1x Brass [C]asing                 |
+1x [G]lass                        |
+```  
+<img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/source_block.png?raw=true">
+  
+## Index
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
 | [setCursorPos(nX, nY)](https://github.com/tweaked-programs/cccbridge/wiki/Source-Block#-setcursorposnx-ny) | Sets the position of the cursor. term.write will begin from this position. |
@@ -23,7 +35,7 @@ This is the [code](https://devbin.dev/QmqbqzuI), that the computer in the [gif](
 | [getCursorPos()](https://github.com/tweaked-programs/cccbridge/wiki/Source-Block#-getcursorpos)       | Returns the current current cursor position.                               |
 | [getSize()](https://github.com/tweaked-programs/cccbridge/wiki/Source-Block#-getsize)            | Returns the current display size.                                          |
 
-***
+## Functions
 
 ### § setCursorPos(nX, nY)  
 Sets the position of the cursor. term.write will begin from this position.  
