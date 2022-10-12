@@ -1,6 +1,6 @@
 ## Description
 
-<img align="left" width="128px" alt="[Image of Pane]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/scroller_block.png?raw=true">
+<img align="left" width="128px" alt="[Image of Pane]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/preview/scroller_pane.png?raw=true">
 
 The Scroller Pane is a peripheral that acts as a HID *(Human Interface Device)*. When a player is looking at it, they see the current selected number from -15 to 15 and can select a different number by scrolling with the mouse wheel on it, if it is not locked.
 It can only be attatched from behind (😏) and can be placed from any angle.  
