@@ -9,10 +9,10 @@ It can only be attatched from behind (😏) and can be placed from any angle.
   
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
-| [setOutput(side, on)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setOutputside-on) | Toggles a redstone signal for a specific side.   |
-| [setAnalogOutput(side, value)]( https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setAnalogOutputside-value  )              | Set a redstone signal strength for a specific side.                                                     |
-| [getOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getOutputside)          | Get the current redstone output of a specific side. *(see ``setOutput``)*                                      |
-| [getInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getInputside)          | Get the current redstone input of a specific side.                           |
+| [getValue()](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-getValue) | Returns the current value of the Scroller Pane.   |
+| [setValue(value)]( https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-setValuevalue  )              | Sets a new value for the Scroller Pane.                                                     |
+| [isLocked()](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-isLocked)          | Returns whether the Scroller Pane is locked or not.                                       |
+| [setLock(state)](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-setLockstate)          | Unlocks the Scroller Pane with state=``false`` *(default)* or locks it with state=``true``.                           |
 
 ***
 
