@@ -1,6 +1,6 @@
 ## Description
 
-<img align="left" width="128px" alt="[Image of Block]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/redrouter_block.png?raw=true">
+<img align="left" width="128px" alt="[Image of Block]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/preview/redrouter_block.png?raw=true">
 
 The RedRouter Block is a Peripheral with the same features as the [Redstone API](https://tweaked.cc/module/redstone.html) *(except for Bundled Cable features and getSides)*.
 By attatching it to a Computer, every side can be configured.  
