@@ -6,6 +6,17 @@ The Target Block **pretends to be a display** *(aka. target)* for the Display Li
 
 A emulated screen has **24 lines**, which could be divided into different sources. However, a source can also use several ones. To define on which line a Source Block starts, this can be configured in the related display link.
   
+## Recipe  
+This is how you craft it:  
+```
+1x [S]ource Block                 |   S..
+                                  |   ...
+                                  |   ...
+```  
+> Note: It is shapeless and reversable by placing back the Target Block in a Crafting Table.
+<img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/target_block.png?raw=true">
+  
+## Index
 |              |                                                  |
 |--------------|--------------------------------------------------|
 | [clear()](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-clear)      | Clears the whole screen.                         |
@@ -14,7 +25,7 @@ A emulated screen has **24 lines**, which could be divided into different source
 | [getSize()](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-getsize)    | Returns the current display size.                |
 | [setWidth(nW)](https://github.com/tweaked-programs/cccbridge/wiki/Target-Block#-setwidthnw) | Sets the new width of the display.               |
 
-***
+## Functions
 
 ### § clear()  
 Clears the whole screen.  
