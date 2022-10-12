@@ -7,9 +7,9 @@ It can only be attatched from behind (😏) and can be placed from any angle.
 
 > 👉 Tipp: Holding shift while scrolling will scroll in 0.1 steps!  
   
-.  
-.  
-.  
+⠀  
+⠀  
+⠀  
 ## Recipe  
 This is how you craft it:  
 ```
