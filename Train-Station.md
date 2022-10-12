@@ -1,6 +1,6 @@
 ## Description
 
-<img align="left" width="128px" alt="[Image of Block]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/train_station.png?raw=true">
+<img align="left" width="128px" alt="[Image of Block]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/preview/train_station.png?raw=true">
 
 The Train Station is a block that already comes with Create. It basically handles *(like the name says)* train stations. But now, it has a peripheral too! It can be attatched to a Computer and this way programmed now.
   
