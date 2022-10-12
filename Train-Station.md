@@ -4,6 +4,12 @@
 
 The Train Station is a block that already comes with Create. It basically handles *(like the name says)* train stations. But now, it has a peripheral too! It can be attatched to a Computer and this way programmed now.
   
+⠀  
+⠀  
+⠀  
+⠀  
+
+## Index
 | | |
 |:----|:----|
 |[assemble()](https://github.com/tweaked-programs/cccbridge/wiki/Train-Station#-assemble)|Assembles a train.|
@@ -18,7 +24,7 @@ The Train Station is a block that already comes with Create. It basically handle
 
 
 
-***
+## Functions
 
 ### § assemble()  
 Assembles a train.  
