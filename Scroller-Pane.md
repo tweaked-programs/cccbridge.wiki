@@ -5,8 +5,22 @@
 The Scroller Pane is a peripheral that acts as a HID *(Human Interface Device)*. When a player is looking at it, they see the current selected number from -15 to 15 and can select a different number by scrolling with the mouse wheel on it, if it is not locked.
 It can only be attatched from behind (😏) and can be placed from any angle.  
 
-> 👉 Tipp: Holding shift while scrolling will scroll in 0.1 steps!
+> 👉 Tipp: Holding shift while scrolling will scroll in 0.1 steps!  
   
+.  
+.  
+.  
+## Recipe  
+This is how you craft it:  
+```
+6x [B]rass Nugget                 |   BPB
+1x [P]recision Mechanism          |   BCB
+1x Brass [C]asing                 |   BWB
+1x [W]ired Modem                  |
+```  
+<img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/scroller_pane.png?raw=true">
+  
+## Index
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
 | [getValue()](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-getValue) | Returns the current value of the Scroller Pane.   |
@@ -14,7 +28,7 @@ It can only be attatched from behind (😏) and can be placed from any angle.
 | [isLocked()](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-isLocked)          | Returns whether the Scroller Pane is locked or not.                                       |
 | [setLock(state)](https://github.com/tweaked-programs/cccbridge/wiki/Scroller-Pane#-setLockstate)          | Unlocks the Scroller Pane with state=``false`` *(default)* or locks it with state=``true``.                           |
 
-***
+## Functions
 
 ### § getValue()  
 Returns the current value of the Scroller Pane.  
