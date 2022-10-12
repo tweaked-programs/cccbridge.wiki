@@ -13,7 +13,7 @@ This is how you craft it:
                                   |   ...
                                   |   ...
 ```  
-> Note: It is shapeless and reversable by placing back the Target Block in a Crafting Table.
+> Note: It is shapeless and reversable to a [Source Block](https://github.com/tweaked-programs/cccbridge/wiki/Source-Block#recipe) again by placing back the Target Block in a Crafting Table.
 <img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/target_block.png?raw=true">
   
 ## Index
