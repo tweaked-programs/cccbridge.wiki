@@ -5,8 +5,18 @@
 The RedRouter Block is a Peripheral with the same features as the [Redstone API](https://tweaked.cc/module/redstone.html) *(except for Bundled Cable features and getSides)*.
 By attatching it to a Computer, every side can be configured.  
 Example: ``setOutput("left",true)`` sets the left side of the block *(not your left)* to redstone power 15 *(max)*.
-Getting input is also possible. ``getAnalogInput("back")`` will return the current redstone power from the blocks back. *(its not the same as ``getAnalogOutput``, as this is only the theoretical wanted power, that can be set)*
+Getting input is also possible. ``getAnalogInput("back")`` will return the current redstone power from the blocks back. *(its not the same as ``getAnalogOutput``, as this is only the theoretical wanted power, that can be set)*  
   
+## Recipe
+This is how you craft it:  
+```
+4x [A]ndesite Alloy               |   ARA
+4x [R]edstone Torch               |   RMR
+1x [M]onitor                      |   ARA
+```  
+<img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/redrouter_block.png?raw=true">
+  
+## Index
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
 | [setOutput(side, on)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setOutputside-on) | Toggles a redstone signal for a specific side.   |
@@ -16,7 +26,7 @@ Getting input is also possible. ``getAnalogInput("back")`` will return the curre
 | [getAnalogOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogOutputside)       | Get the redstone output signal strength for a specific side.  *(see ``setAnalogOutput``)*                               |
 | [getAnalogInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogInputside)            | Get the redstone input signal strength for a specific side.                                          |
 
-***
+## Functions
 
 ### § setOutput(side, on)  
 Toggles a redstone signal for a specific side.  
