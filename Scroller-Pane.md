@@ -5,7 +5,7 @@
 The Scroller Pane is a peripheral that acts as a HID *(Human Interface Device)*. When a player is looking at it, they see the current selected number from -15 to 15 and can select a different number by scrolling with the mouse wheel on it, if it is not locked.
 It can only be attatched from behind (😏) and can be placed from any angle.  
 
-> 👉 Tipp: Holding shift while scrolling will scroll in 0.1 steps!  
+> 👉 Tip: Holding shift while scrolling will scroll in 0.1 steps!  
   
 ⠀  
 ⠀  
