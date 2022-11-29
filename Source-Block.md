@@ -9,8 +9,9 @@ Basically, this is more or less the **[Term API](https://tweaked.cc/module/term.
 > Note: The Source Block will also send a "monitor_resize" event, whenever the display size of the target changes.
   
 ## Example
-![Computer running on a Create Display](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif)  
-This is the [code](https://devbin.dev/QmqbqzuI), that the computer in the [gif](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif) uses.  
+<img width="512px" alt="[Preview of linked gif]" src="https://user-images.githubusercontent.com/53350357/204658687-1082c939-37ed-4ac2-905d-a4619a19de99.png">  
+
+This is the [code](https://gist.github.com/1Turtle/cc9414d1488489d3aff5f36a99bcc3ab), that the computer in the [gif](https://tweaked-programs.cc/content/images/size/w1000/2022/08/example-1-1.gif) uses.  
   
 ## Recipe  
 This is how you craft it:  
