@@ -2,10 +2,11 @@
 
 <img align="left" width="128px" alt="[Image of Block]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/preview/redrouter_block.png?raw=true">
 
-The RedRouter Block is a Peripheral with the same features as the [Redstone API](https://tweaked.cc/module/redstone.html) *(except for Bundled Cable features and getSides)*.
-By attatching it to a Computer, every side can be configured.  
-Example: ``setOutput("left",true)`` sets the left side of the block *(not your left)* to redstone power 15 *(max)*.
-Getting input is also possible. ``getAnalogInput("back")`` will return the current redstone power from the blocks back. *(its not the same as ``getAnalogOutput``, as this is only the theoretical wanted power, that can be set)*  
+The RedRouter Block is a peripheral that can interact with Redstone in the world using the same [Redstone API](https://tweaked.cc/module/redstone.html) _(except for Bundled Cable features and getSides)_.
+By connecting it to a Computer, every side can be configured to send and receive redstone power.
+
+Example: ``setOutput("left",true)`` sets the left side of the block **_(not your left)_** to maximum redstone power *(aka. 15)*.
+Getting redstone power from the world as input is also possible. ``getAnalogInput("back")`` will return the current redstone power from the blocks back. _(its not the same as ``getAnalogOutput``, as this is only the configured power to send out, and not what you are receiving)_  
   
 ## Recipe
 This is how you craft it:  
@@ -16,7 +17,20 @@ This is how you craft it:
 ```  
 <img alt="[Recipe]" src="https://github.com/tweaked-programs/cccbridge/blob/current/docs/recipe/redrouter_block.png?raw=true">
   
-## Index
+## Metadata
+| | |
+|-|-|
+|Peripheral|v1|
+|Attach name|`redrouter`|
+
+## Events
+The RedRouter can send the following event:
+| Name | Description | Parameter 1 |
+|------|-------------|------------|
+| `"redstone"` | Whenever a redstone signal has changed. | `string`: attatched_name |
+
+## Functions
+### Index
 |                      |                                                                            |
 |----------------------|----------------------------------------------------------------------------|
 | [setOutput(side, on)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-setOutputside-on) | Toggles a redstone signal for a specific side.   |
@@ -26,7 +40,7 @@ This is how you craft it:
 | [getAnalogOutput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogOutputside)       | Get the redstone output signal strength for a specific side.  *(see ``setAnalogOutput``)*                               |
 | [getAnalogInput(side)](https://github.com/tweaked-programs/cccbridge/wiki/RedRouter-Block#-getAnalogInputside)            | Get the redstone input signal strength for a specific side.                                          |
 
-## Functions
+---
 
 ### § setOutput(side, on)  
 Toggles a redstone signal for a specific side.  
