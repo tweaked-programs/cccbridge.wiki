@@ -1,6 +1,6 @@
 STOP! This wiki section is OUTDATED!
 We are moving the wiki away to its own place, with history for its older versions and such. Sorry for the trouble!
-We will link you to the new wiki section ~~right here~~!
+We will link you to the new wiki section [**right here**](https://cccbridge.tweaked-programs.cc/)!
 
 ---
 
